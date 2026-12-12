@@ -127,11 +127,11 @@ kotlin {
                 }
                 implementation("software.amazon.awssdk:netty-nio-client")
                 implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
-                implementation("org.freemarker:freemarker:2.3.33")
+                implementation("org.freemarker:freemarker:2.3.35")
 
                 implementation("org.apache.logging.log4j:log4j-core:2.23.1")
                 implementation("org.apache.logging.log4j:log4j-slf4j2-impl:2.23.1")
-                implementation("org.freemarker:freemarker:2.3.33")
+                implementation("org.freemarker:freemarker:2.3.35")
                 configurations["kapt"].dependencies.addAll(
                     listOf(
                         project.dependencies.create("io.micronaut:micronaut-inject-java:$micronautCoreVersion"),
